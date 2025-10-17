@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Itaim Prime - Loja de Suplementos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">ITAIM PRIME</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Produtos</a>
+        <a href="sobrenos.html">Sobre nós</a>
+        <a href="roupa.html">Roupas</a>
+        <a href="#blog">Blog</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn icon" id="cartBtn">🛒</button>
+        <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CARROSSEL -->
+  <section class="carousel" id="carrossel">
+    <div class="carousel-track">
+      <div class="slide"><img src="imagens/794ff2fb-aa7a-4f30-8245-101d400f10b6.jpg" alt="Slide 1"></div>
+      <div class="slide"><img src="imagens/WhatsApp Image 2025-10-08 at 12.54.11 PM.jpeg" alt="Slide 2"></div>
+      <div class="slide"><img src="imagens/WhatsApp Image 2025-10-08 at 12.54.10 PM (1).jpeg" alt="Slide 3"></div>
+    </div>
+    <button class="btn prev">‹</button>
+    <button class="btn next">›</button>
+    <div class="carousel-dots"></div>
+  </section>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>BEM-VINDO AO ITAIM PRIME</h1>
+        <p>Qualidade, Confiança, Segurança ITAIM PRIME.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#produtos">Ver Produtos</a>
+          <a class="btn ghost" href="#sobre">Saiba Mais</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="container" id="produtos">
+    <h2 class="section-title">Nossos Produtos</h2>
+    <div class="prod-grid" id="productGrid">
+      <article class="card">
+        <img src="imagens/creatina.png" alt="Creatina IntegralMédica" class="sem-zoom">
+        <div class="card-body">
+          <h3>Creatina IntegralMédica</h3>
+          <p>Qualidade com o melhor preço! 300g</p>
+          <div class="price-row">
+            <span class="price">R$ 63,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/fotowhey.jpg" alt="Whey Protein" class="sem-zoom">
+        <div class="card-body">
+          <h3>Whey Protein</h3>
+          <p>Alta concentração de proteína — 900g.</p>
+          <div class="price-row">
+            <span class="price">R$ 129,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/fotowhey.jpg" alt="Whey Protein isolado" class="sem-zoom">
+        <div class="card-body">
+          <h3>Whey Protein Isolado</h3>
+          <p>Alta concentração de proteína — 1kg.</p>
+          <div class="price-row">
+            <span class="price">R$ 156,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/pre.webp" alt="Pré Treino" class="sem-zoom">
+        <div class="card-body">
+          <h3>Pré Treino</h3>
+          <p>Melhor desempenho e mais disposição nos treinos.</p>
+          <div class="price-row">
+            <span class="price">R$ 156,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/glutamia.png" alt="Glutamina" class="sem-zoom">
+        <div class="card-body">
+          <h3>Glutamina</h3>
+          <p>Melhor qualidade de vida e recuperação muscular.</p>
+          <div class="price-row">
+            <span class="price">R$ 156,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/melatonina.webp" alt="Melatonina" class="sem-zoom">
+        <div class="card-body">
+          <h3>Melatonina</h3>
+          <p>Melhore seu sono e seu bem-estar.</p>
+          <div class="price-row">
+            <span class="price">R$ 156,90</span>
+            <button class="btn small add-to-cart">Adicionar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Itaim Prime</h4>
+        <p>Performance e qualidade que você confia.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <p>Email: contato@itaimprime.com</p>
+        <p>WhatsApp: (89) 99999-9999</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> Itaim Prime. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- BOTÃO WHATSAPP -->
+  <a href="https://wa.me/5589981139176?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Itaim%20Prime." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
